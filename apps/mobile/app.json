@@ -13,7 +13,7 @@
     "ios": { "bundleIdentifier": "com.sillygoose.app", "supportsTablet": true },
     "android": { "package": "com.sillygoose.app" },
     "extra": {
-      "apiBaseUrl": "https://silly-goose-mutual.onrender.com"
+      "apiBaseUrl": "http://localhost:3100"
     }
   }
 }
